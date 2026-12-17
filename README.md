@@ -1,4 +1,4 @@
-# Hi, I’m Huyn 👋
+# Hi, I’m Wuyn 👋
 
 I build practical web apps, backend systems, and developer tools with a focus on clean architecture and usability.
 
